@@ -63,8 +63,8 @@ To keep the repository lightweight and reproducible:
 
 This project was completed collaboratively by:
 
+- Subhechha Bharatiya https://github.com/socio000
 - Vishwajeet Gupta https://github.com/vishwajeetguptaiitbhu
 - Priti Gupta https://github.com/Avanjhni
-- Subhechha Bharatiya https://github.com/socio000
 
 Each contributor participated in different stages of the project, including data analysis, feature engineering, model development, experimentation, and evaluation.
