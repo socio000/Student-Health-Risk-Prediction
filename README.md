@@ -47,7 +47,7 @@ The final CatBoost model was developed through an iterative machine learning pip
 | CatBoost (Baseline) | 87.19% | — |
 | XGBoost + Class Weights + Hyperparameter adjustment| 89.91% | — |
 | CatBoost + Class Weights | 94.91% | — |
-| **CatBoost + Feature Engineering (Final)** | **94.92%** | **94.90%** |
+| **CatBoost + Class Weights + Feature Engineering (Final)** | **94.92%** | **94.90%** |
 
 ## 📝 Repository Notes
 
