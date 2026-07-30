@@ -45,6 +45,7 @@ The final CatBoost model was developed through an iterative machine learning pip
 | Model | Validation Balanced Accuracy | Kaggle Public Leaderboard |
 |-------|------------------------------:|--------------------------:|
 | CatBoost (Baseline) | 87.19% | — |
+| XGBoost + Class Weights + Hyperparameter adjustment| 89.91% | — |
 | CatBoost + Class Weights | 94.91% | — |
 | **CatBoost + Feature Engineering (Final)** | **94.92%** | **94.90%** |
 
@@ -62,7 +63,7 @@ To keep the repository lightweight and reproducible:
 
 This project was completed collaboratively by:
 
-- Vishwajeet Gupta
+- Vishwajeet Gupta https://github.com/vishwajeetguptaiitbhu
 - Priti Gupta https://github.com/Avanjhni
 - Subhechha Bharatiya https://github.com/socio000
 
