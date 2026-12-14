@@ -1,6 +1,9 @@
-# Health-Risk-Prediction-ML
+# 🩺 Student Health Risk Prediction
+
+![Python](https://img.shields.io/badge/Python-3.10%2B-blue) ![CatBoost](https://img.shields.io/badge/CatBoost-final%20model-yellow) ![Balanced Accuracy](https://img.shields.io/badge/balanced%20accuracy-94.9%25-brightgreen)
+
 End-to-end multiclass classification project featuring EDA, feature engineering, class-weight optimization, CatBoost/XGBoost modeling, and performance optimization for Balanced Accuracy on a large-scale healthcare dataset.
-The dataset is publicly available from the Kaggle Playground Series Season 6 Episode 7 competition and is not included in this repository due to GitHub file size limitations
+The dataset is publicly available from the Kaggle Playground Series Season 6 Episode 7 competition and is not included in this repository due to GitHub file size limitations.
 
 ## 🚀 Project Highlights
 
